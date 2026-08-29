@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+Fmltb4MrTk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Carlos\\Documents\\Projetos\\Nexus\\nexus.api\\nexus.api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Carlos\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\Carlos\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}
